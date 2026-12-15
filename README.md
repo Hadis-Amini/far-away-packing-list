@@ -52,8 +52,8 @@ Open http://localhost:3000 in your browser.
 
 ## Learning Resources
 
-This project is part of my React learning journey, following Jonas Schmedtmann's React course.
+This project is part of my React learning journey.
 
 ---
 
-Developed as a hands-on React learning project.
+Developed as a hands-on React learning project..
